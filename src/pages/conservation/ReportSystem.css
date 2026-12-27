@@ -1,0 +1,277 @@
+﻿.report-system {
+  min-height: 100vh;
+  background: #061d27;
+}
+
+.rs-header {
+  padding: 140px 6% 55px;
+  text-align: center;
+  background: linear-gradient(
+    180deg,
+    #0b303e,
+    #061d27
+  );
+}
+
+.rs-header h1 {
+  color: white;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.rs-header p {
+  max-width: 760px;
+  margin: 0 auto 28px;
+  color: #b5cfd8;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.rs-main,
+.rs-dashboard {
+  max-width: 1400px;
+  margin: auto;
+  padding: 30px 5% 70px;
+}
+
+.rs-main .community-form,
+.rs-main .community-guidance {
+  border: 1px solid rgba(57,216,197,.25);
+  border-radius: 20px;
+}
+
+.rs-main .community-form h2 {
+  font-size: 28px;
+  margin-bottom: 28px;
+}
+
+.rs-main .community-form input,
+.rs-main .community-form select,
+.rs-main .community-form textarea {
+  box-sizing: border-box;
+}
+
+.rs-main .community-guidance h3 {
+  margin-top: 20px;
+}
+
+.rs-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 24px;
+  margin-bottom: 35px;
+}
+
+.rs-stats .community-stat {
+  border: 1px solid rgba(57,216,197,.25);
+  border-radius: 18px;
+  padding: 30px 20px;
+}
+
+.rs-stats .community-stat:nth-child(2) svg {
+  color: #60a5fa;
+}
+
+.rs-stats .community-stat:nth-child(3) svg {
+  color: #fbbf24;
+}
+
+.rs-stats .community-stat:nth-child(4) svg {
+  color: #4ade80;
+}
+
+.rs-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.rs-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rs-filter {
+  padding: 12px 20px;
+  background: #102f3a;
+  color: #c5dce4;
+  border: 1px solid #31515d;
+  border-radius: 10px;
+  cursor: pointer;
+  font: inherit;
+  transition: .25s;
+}
+
+.rs-filter:hover,
+.rs-filter.active {
+  background: #29c7b5;
+  color: #061d27;
+  border-color: #29c7b5;
+}
+
+.rs-demo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a8c8d4;
+  font-size: 14px;
+}
+
+.rs-demo input {
+  accent-color: #29c7b5;
+}
+
+.rs-reports {
+  margin-top: 30px;
+  align-items: stretch;
+}
+
+.rs-reports .report-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(57,216,197,.25);
+  border-radius: 18px;
+  overflow-wrap: anywhere;
+  transition: border-color .3s, box-shadow .3s;
+}
+
+.rs-reports .report-card:hover {
+  border-color: #39d8c5;
+  box-shadow: 0 8px 25px rgba(57,216,197,.08);
+}
+
+.rs-reports .report-meta {
+  margin-top: auto;
+}
+
+.rs-id {
+  display: block;
+  font-size: 11px;
+  color: #8daab5;
+  margin-bottom: 15px;
+}
+
+.report-status.registered {
+  color: #93c5fd;
+  background: rgba(59,130,246,.15);
+}
+
+.report-status.under-review {
+  color: #fbbf24;
+  background: rgba(251,191,36,.12);
+}
+
+.report-status.resolved {
+  color: #4ade80;
+  background: rgba(74,222,128,.12);
+}
+
+.rs-status-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #31515d;
+  padding-top: 20px;
+  margin-top: 25px;
+  color: #a8c8d4;
+  font-size: 14px;
+}
+
+.rs-status-control select {
+  background: #061d27;
+  color: white;
+  border: 1px solid #31515d;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.rs-success {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 1px solid #4ade80;
+  border-radius: 12px;
+  background: rgba(74,222,128,.08);
+  color: #86efac;
+}
+
+.rs-error {
+  color: #fca5a5;
+  margin: 15px 0;
+}
+
+.rs-empty {
+  text-align: center;
+  background: #0d2b38;
+  border: 1px dashed #31515d;
+  border-radius: 20px;
+  padding: 60px 25px;
+  margin-top: 25px;
+}
+
+.rs-empty svg {
+  color: #39d8c5;
+}
+
+.rs-empty h2 {
+  margin: 20px 0 12px;
+}
+
+.rs-empty p {
+  color: #a8c8d4;
+}
+
+.rs-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #39d8c5;
+  border: 1px solid #39d8c5;
+  border-radius: 10px;
+  padding: 12px 22px;
+  margin-top: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .25s;
+}
+
+.rs-link:hover {
+  background: #39d8c5;
+  color: #061d27;
+}
+
+@media (max-width: 900px) {
+  .rs-stats {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .rs-header {
+    padding: 110px 20px 35px;
+  }
+
+  .rs-stats {
+    gap: 12px;
+  }
+
+  .rs-stats .community-stat {
+    padding: 20px 10px;
+  }
+
+  .rs-reports {
+    grid-template-columns: 1fr;
+  }
+
+  .rs-filter {
+    padding: 10px 14px;
+  }
+}

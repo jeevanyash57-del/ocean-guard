@@ -1,0 +1,234 @@
+﻿/* OceanGuard global footer */
+
+#root footer:not(.og-footer) {
+  display: none;
+}
+
+.og-footer {
+  background: #081f29;
+  color: #a5c5d2;
+  border-top: 1px solid rgba(57,216,197,0.18);
+  padding: 0 7%;
+  margin-top: 60px;
+  box-sizing: border-box;
+}
+
+.og-footer-cta {
+  text-align: center;
+  padding: 65px 20px;
+  border-bottom: 1px solid #25434d;
+}
+
+.og-footer-eyebrow {
+  color: #39d8c5;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.og-footer-cta h2 {
+  color: #ffffff;
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.3;
+  margin: 18px 0;
+}
+
+.og-footer-cta p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 26px;
+}
+
+.og-footer-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #29bfb3;
+  color: #081f29;
+  padding: 14px 26px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+
+.og-footer-button:hover {
+  background: #55dfd1;
+}
+
+.og-footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.3fr;
+  gap: 40px;
+  padding: 55px 0;
+  align-items: start;
+}
+
+.og-footer-grid > div {
+  min-width: 0;
+}
+
+.og-footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.og-footer-logo img {
+  width: 42px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.og-footer-logo h2 {
+  color: #ffffff;
+  font-size: 24px;
+  margin: 0;
+}
+
+.og-footer-logo span {
+  color: #39d8c5;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.og-footer-brand p {
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 20px;
+}
+
+.og-footer h3 {
+  color: #ffffff;
+  font-size: 17px;
+  margin: 0 0 22px;
+}
+
+.og-footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.og-footer-column a {
+  color: #a5c5d2;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+  transition: color 0.25s ease;
+}
+
+.og-footer-column a:hover {
+  color: #39d8c5;
+}
+
+.og-mission-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.og-sdg-badge {
+  width: 112px;
+  min-height: 112px;
+  flex: 0 0 112px;
+  box-sizing: border-box;
+  background: #087bb5;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.og-sdg-badge strong {
+  font-size: 27px;
+  line-height: 1;
+}
+
+.og-sdg-badge span {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.og-sdg-badge svg {
+  flex-shrink: 0;
+}
+
+.og-mission-content h4 {
+  color: #ffffff;
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.og-mission-content p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.og-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 0;
+  border-top: 1px solid #25434d;
+  font-size: 13px;
+}
+
+.og-footer-bottom button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: #39d8c5;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.og-footer-signature {
+  text-align: center;
+  padding: 10px 0 30px;
+  color: #779ba8;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+@media (max-width: 1200px) {
+  .og-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .og-footer {
+    padding: 0 6%;
+  }
+
+  .og-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .og-footer-cta {
+    padding: 45px 0;
+  }
+
+  .og-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}

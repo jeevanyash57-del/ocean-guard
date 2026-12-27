@@ -1,0 +1,655 @@
+﻿.oi-page {
+  --oi-bg: #071f2b;
+  --oi-card: #10313e;
+  --oi-accent: #39d8c5;
+  --oi-text: #b9d4df;
+  --oi-border: rgba(57,216,197,.22);
+
+  background: var(--oi-bg);
+  color: white;
+  min-height: 100vh;
+}
+
+.oi-page * {
+  box-sizing: border-box;
+}
+
+/* HERO SECTION */
+
+.oi-hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 130px 8% 90px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,18,29,.94) 0%,
+      rgba(3,18,29,.78) 35%,
+      rgba(3,18,29,.25) 75%
+    ),
+    url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=2400&fit=crop");
+
+  background-color: #0b2939;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.oi-hero-content {
+  width: 100%;
+  max-width: 780px;
+  position: relative;
+}
+
+.oi-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--oi-accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 1.6;
+}
+
+.oi-eyebrow > span {
+  width: 38px;
+  height: 2px;
+  flex-shrink: 0;
+  background: var(--oi-accent);
+}
+
+.oi-hero h1 {
+  font-size: clamp(52px, 7.5vw, 110px);
+  line-height: 1.06;
+  letter-spacing: -3px;
+  font-weight: 800;
+  color: white;
+  margin: 28px 0;
+}
+
+.oi-hero h1 span {
+  display: block;
+  color: var(--oi-accent);
+}
+
+.oi-hero p {
+  max-width: 590px;
+  color: #d3e6ed;
+  font-size: 21px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* SECTION NAVIGATION */
+
+.oi-navigation {
+  position: sticky;
+  top: 75px;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  background: #0d2b37;
+  border-bottom: 1px solid var(--oi-border);
+  padding: 0 5%;
+  gap: 35px;
+  overflow-x: auto;
+}
+
+.oi-navigation button {
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: var(--oi-text);
+  padding: 23px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.oi-navigation button:hover,
+.oi-navigation button.active {
+  color: var(--oi-accent);
+  border-bottom-color: var(--oi-accent);
+}
+
+/* GENERAL STRUCTURE */
+
+.oi-container {
+  max-width: 1500px;
+  margin: auto;
+  padding: 0 5% 70px;
+}
+
+.oi-section {
+  padding-top: 85px;
+  scroll-margin-top: 145px;
+}
+
+.oi-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: var(--oi-accent);
+  line-height: 1.7;
+}
+
+.oi-section h2,
+.oi-action h2 {
+  font-size: clamp(30px, 3.5vw, 46px);
+  color: white;
+  line-height: 1.25;
+  margin: 15px 0 20px;
+}
+
+.oi-intro {
+  color: var(--oi-text);
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 35px;
+}
+
+/* INITIATIVE CARDS */
+
+.oi-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-auto-rows: 1fr;
+  gap: 28px;
+}
+
+.oi-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--oi-card);
+  border: 1px solid var(--oi-border);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform .3s, border-color .3s;
+}
+
+.oi-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--oi-accent);
+}
+
+.oi-card-image {
+  position: relative;
+  height: 210px;
+  background-color: #123c49;
+  background-image: linear-gradient(
+    135deg,#10313e,#155361
+  );
+  background-size: cover;
+  background-position: center;
+}
+
+.oi-number {
+  position: absolute;
+  top: 22px;
+  left: 24px;
+  font-size: 23px;
+  font-weight: 700;
+  color: white;
+}
+
+.oi-card-image > svg {
+  position: absolute;
+  bottom: 20px;
+  left: 24px;
+  padding: 12px;
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  color: var(--oi-accent);
+  background: rgba(4,25,35,.85);
+}
+
+.oi-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 28px;
+}
+
+.oi-card h3,
+.oi-project h3,
+.oi-india-card h3 {
+  font-size: 24px;
+  line-height: 1.35;
+  color: white;
+  margin: 0 0 15px;
+}
+
+.oi-card p,
+.oi-project p,
+.oi-india-card p {
+  color: var(--oi-text);
+  font-size: 16px;
+  line-height: 1.85;
+  margin: 0 0 24px;
+}
+
+.oi-focus {
+  margin-top: auto;
+  border-top: 1px solid var(--oi-border);
+  padding-top: 20px;
+}
+
+.oi-focus small {
+  display: block;
+  color: #8fb2bf;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.oi-focus strong {
+  color: var(--oi-accent);
+  font-size: 15px;
+}
+
+/* GLOBAL PROJECTS */
+
+.oi-project-grid,
+.oi-india-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  grid-auto-rows: 1fr;
+  gap: 28px;
+}
+
+.oi-project,
+.oi-india-card {
+  background: var(--oi-card);
+  border: 1px solid var(--oi-border);
+  border-radius: 20px;
+  padding: 32px;
+  transition: border-color .3s, transform .3s;
+}
+
+.oi-project:hover,
+.oi-india-card:hover {
+  border-color: var(--oi-accent);
+  transform: translateY(-4px);
+}
+
+.oi-project {
+  display: flex;
+  flex-direction: column;
+}
+
+.oi-project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--oi-accent);
+  margin-bottom: 25px;
+}
+
+.oi-project-top span {
+  color: #8fb2bf;
+  font-size: 22px;
+}
+
+.oi-category {
+  color: var(--oi-accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.oi-external {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  color: var(--oi-accent);
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: auto;
+}
+
+.oi-external:hover {
+  text-decoration: underline;
+}
+
+/* INDIAN INITIATIVES */
+
+.oi-india-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.oi-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  background: #174552;
+  color: var(--oi-accent);
+  border-radius: 15px;
+}
+
+.oi-india-card p {
+  margin-bottom: 0;
+}
+
+/* COMMUNITY IMPACT */
+
+.oi-stats {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 24px;
+}
+
+.oi-stats article {
+  text-align: center;
+  padding: 35px 20px;
+  border: 1px solid var(--oi-border);
+  background: var(--oi-card);
+  border-radius: 18px;
+}
+
+.oi-stats svg {
+  color: var(--oi-accent);
+}
+
+.oi-stats article:nth-child(2) svg {
+  color: #fbbf24;
+}
+
+.oi-stats article:nth-child(3) svg {
+  color: #4ade80;
+}
+
+.oi-stats strong {
+  display: block;
+  color: var(--oi-accent);
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 16px 0 12px;
+}
+
+.oi-stats p {
+  color: var(--oi-text);
+  margin: 0;
+}
+
+.oi-note {
+  color: #91b0bd;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+
+.oi-progress {
+  background: var(--oi-card);
+  border: 1px solid var(--oi-border);
+  border-radius: 18px;
+  padding: 30px;
+  margin-top: 30px;
+}
+
+.oi-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.oi-progress-heading h3 {
+  font-size: 21px;
+  margin: 0;
+}
+
+.oi-progress-heading strong {
+  color: var(--oi-accent);
+  font-size: 26px;
+}
+
+.oi-progress-track {
+  height: 12px;
+  background: #071f2b;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.oi-progress-track > div {
+  height: 100%;
+  background: var(--oi-accent);
+  border-radius: 20px;
+  transition: width .5s ease;
+}
+
+.oi-progress p {
+  color: var(--oi-text);
+  margin: 18px 0 0;
+  font-size: 14px;
+}
+
+/* TAKE ACTION */
+
+.oi-action {
+  text-align: center;
+  margin-top: 85px;
+  padding: 60px 35px;
+  background: linear-gradient(
+    135deg,#10313e,#0c3944
+  );
+  border: 1px solid var(--oi-border);
+  border-radius: 25px;
+}
+
+.oi-action > svg {
+  display: block;
+  margin: 0 auto 25px;
+  color: var(--oi-accent);
+}
+
+.oi-action > p {
+  color: var(--oi-text);
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto 35px;
+}
+
+.oi-action-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 18px;
+  margin: 35px 0;
+}
+
+.oi-action-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  background: #092631;
+  border-radius: 14px;
+  padding: 25px 16px;
+  color: var(--oi-text);
+  line-height: 1.6;
+}
+
+.oi-action-grid svg {
+  color: var(--oi-accent);
+}
+
+.oi-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.oi-primary,
+.oi-secondary,
+.oi-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 25px;
+  border: 1px solid var(--oi-accent);
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .25s ease;
+}
+
+.oi-primary {
+  background: var(--oi-accent);
+  color: #071f2b;
+}
+
+.oi-secondary,
+.oi-back {
+  color: var(--oi-accent);
+}
+
+.oi-primary:hover {
+  background: #83f4e5;
+  color: #071f2b;
+}
+
+.oi-secondary:hover,
+.oi-back:hover {
+  background: var(--oi-accent);
+  color: #071f2b;
+}
+
+.oi-back {
+  margin-top: 40px;
+}
+
+.oi-page button:focus-visible,
+.oi-page a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+  .oi-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .oi-stats,
+  .oi-action-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .oi-navigation {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 650px) {
+  .oi-hero {
+    min-height: 460px;
+    padding: 120px 7% 65px;
+  }
+
+  .oi-hero h1 {
+    font-size: clamp(42px,11vw,70px);
+    letter-spacing: -1.5px;
+  }
+
+  .oi-hero p {
+    font-size: 17px;
+  }
+
+  .oi-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .oi-navigation {
+    justify-content: flex-start;
+    gap: 5px;
+  }
+
+  .oi-navigation button {
+    font-size: 13px;
+    padding: 18px 12px;
+  }
+
+  .oi-section {
+    padding-top: 60px;
+  }
+
+  .oi-grid,
+  .oi-project-grid,
+  .oi-india-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .oi-card-content,
+  .oi-project,
+  .oi-india-card {
+    padding: 24px;
+  }
+
+  .oi-india-card {
+    gap: 16px;
+  }
+
+  .oi-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .oi-stats {
+    gap: 12px;
+  }
+
+  .oi-stats strong {
+    font-size: 36px;
+  }
+
+  .oi-action {
+    padding: 40px 20px;
+  }
+
+  .oi-buttons a {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oi-page * {
+    transition: none !important;
+  }
+}
+
+/* Sticky navigation alignment fix */
+
+.oi-navigation {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: #0d2b37;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.oi-section {
+  scroll-margin-top: 70px;
+}
+

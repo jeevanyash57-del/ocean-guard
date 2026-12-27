@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 88">
+  <defs>
+    <clipPath id="shield">
+      <path d="M40 5 L73 17 V40 Q73 65 40 82 Q7 65 7 40 V17 Z"/>
+    </clipPath>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#428f9f"/>
+      <stop offset="1" stop-color="#032333"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#shield)">
+    <rect width="80" height="88" fill="url(#ocean)"/>
+
+    <g fill="none" stroke="#83c9d8" stroke-width="6">
+      <path d="M-5 20 Q15 7 40 20 T85 18"/>
+      <path d="M-5 34 Q15 21 40 34 T85 32"/>
+      <path d="M-5 48 Q15 35 40 48 T85 46"/>
+      <path d="M-5 62 Q15 49 40 62 T85 60"/>
+      <path d="M-5 76 Q15 63 40 76 T85 74"/>
+    </g>
+  </g>
+
+  <path d="M40 5 L73 17 V40 Q73 65 40 82 Q7 65 7 40 V17 Z"
+    fill="none"
+    stroke="#39d8c5"
+    stroke-width="3.5"
+    stroke-linejoin="round"/>
+</svg>

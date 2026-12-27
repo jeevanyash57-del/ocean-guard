@@ -1,0 +1,271 @@
+
+/* ==============================
+   OCEANGUARD - MARINE LIFE PAGE
+============================== */
+
+.marine-page {
+  min-height: 100vh;
+  background: #061d27;
+  color: #f5f8fa;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.marine-header {
+  padding: 35px 8%;
+  border-bottom: 1px solid #24434b;
+}
+
+.marine-header h1 {
+  font-size: 42px;
+  margin: 35px 0 10px;
+}
+
+.marine-header p {
+  color: #a9c0ca;
+}
+
+.marine-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #38d5bd;
+  text-decoration: none;
+}
+
+/* HERO */
+
+.marine-hero {
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  padding: 50px 8%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 20, 30, .95),
+      rgba(3, 20, 30, .35)
+    ),
+    url("https://images.unsplash.com/photo-1546026423-cc4642628d2b?w=1600")
+    center/cover no-repeat;
+}
+
+.marine-hero-content {
+  max-width: 700px;
+}
+
+.marine-hero-content span {
+  color: #38d5bd;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.marine-hero h2 {
+  font-size: clamp(35px, 5vw, 60px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.marine-hero p {
+  color: #d1e0e5;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+/* INTRODUCTION */
+
+.marine-intro,
+.marine-species,
+.marine-importance,
+.marine-threats {
+  padding: 75px 8%;
+}
+
+.marine-intro h2,
+.marine-species h2,
+.marine-importance h2,
+.marine-threats h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.marine-intro p,
+.marine-species > p {
+  color: #a9c0ca;
+  line-height: 1.9;
+  max-width: 850px;
+}
+
+/* SPECIES CARDS */
+
+.marine-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 35px;
+}
+
+.marine-card {
+  background: #102f3a;
+  border: 1px solid #244650;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: .3s ease;
+}
+
+.marine-card:hover {
+  transform: translateY(-7px);
+  border-color: #38d5bd;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, .2);
+}
+
+.marine-card img {
+  display: block;
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.marine-card > div {
+  padding: 10px 25px 25px;
+}
+
+.marine-card h3 {
+  font-size: 25px;
+}
+
+.marine-card p {
+  color: #b4c9d0;
+  line-height: 1.8;
+}
+
+/* IMPORTANCE */
+
+.importance-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.importance-grid > div {
+  background: #102f3a;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #244650;
+  transition: .3s;
+}
+
+.importance-grid > div:hover {
+  border-color: #38d5bd;
+  transform: translateY(-5px);
+}
+
+.importance-grid svg {
+  color: #38d5bd;
+  width: 32px;
+  height: 32px;
+}
+
+.importance-grid p {
+  color: #b4c9d0;
+  line-height: 1.8;
+}
+
+/* THREATS */
+
+.marine-threats {
+  background: #0b2631;
+}
+
+.marine-threats li {
+  color: #b4c9d0;
+  line-height: 2;
+  margin: 10px 0;
+}
+
+/* CONSERVATION CTA */
+
+.marine-action {
+  text-align: center;
+  padding: 85px 8%;
+}
+
+.marine-action svg {
+  color: #38d5bd;
+}
+
+.marine-action h2 {
+  font-size: 35px;
+}
+
+.marine-action p {
+  color: #b4c9d0;
+  line-height: 1.8;
+}
+
+.marine-action a {
+  display: inline-block;
+  margin-top: 20px;
+  background: #2cc9b1;
+  color: #06202a;
+  padding: 16px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.marine-action a:hover {
+  background: #42e5ce;
+  transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+.marine-footer {
+  padding: 30px;
+  text-align: center;
+  color: #8caeb9;
+  border-top: 1px solid #24434b;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .importance-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .marine-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .marine-header h1 {
+    font-size: 32px;
+  }
+
+  .marine-hero {
+    min-height: 400px;
+  }
+
+  .marine-intro,
+  .marine-species,
+  .marine-importance,
+  .marine-threats {
+    padding: 50px 6%;
+  }
+}
+
+@media (max-width: 450px) {
+  .importance-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .marine-card img {
+    height: 220px;
+  }
+}
